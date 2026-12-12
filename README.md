@@ -6,7 +6,8 @@ Tým: Adam Česnek (vedoucí týmu), Vojtěch Tvrzník, Jonáš Podzemský
 
 ## Obsah
 
-- `Autoservis_projekt.docx` / `.pdf`: aktuální verze dokumentace
+- `Autoservis_projekt.pdf`: finální verze k odevzdání do Moodlu
+- `Autoservis_projekt.docx`: zdrojový dokument, PDF se z něj exportuje
 - `diagramy/`: UML diagramy v draw.io a SVG exporty
   - 01 diagram tříd
   - 02 stavový diagram: zakázka
